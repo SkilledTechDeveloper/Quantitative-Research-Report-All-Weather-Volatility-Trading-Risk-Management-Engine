@@ -1,0 +1,2 @@
+# Quantitative-Research-Report-All-Weather-Volatility-Trading-Risk-Management-Engine
+All-weather quantitative volatility trading and risk management engine in Python. Captures the Variance Risk Premium (VIX vs. realized volatility), dynamically switches between short-vol carry and long-vol tail hedging, neutralizes directional delta risk, and features a live 3D volatility surface and P&amp;L stress-test Streamlit dashboard.
